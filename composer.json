@@ -16,7 +16,7 @@
         "mongo"
     ],
     "require": {
-        "php": "^8.0"
+        "php": "^8.3"
     },
     "autoload": {
         "psr-4": {
